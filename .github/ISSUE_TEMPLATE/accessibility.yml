@@ -9,7 +9,7 @@ body:
         Thank you for telling us. Only the first box is required; fill in
         whatever else you know. Screenshots and recordings are optional, and
         you never need to tell us about a disability. What happens next is
-        described in [ACCESSIBILITY.md](https://github.com/0xCAFEBABEx0/athena/blob/main/ACCESSIBILITY.md).
+        described in [ACCESSIBILITY.md](https://github.com/bluewa1ker/athena/blob/main/ACCESSIBILITY.md).
   - type: textarea
     id: barrier
     attributes:

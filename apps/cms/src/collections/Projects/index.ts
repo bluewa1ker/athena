@@ -122,7 +122,7 @@ export const Projects: CollectionConfig<'projects'> = {
       access: { read: hideWhenPrivate },
       admin: {
         description:
-          'GitHub repository as owner/name, e.g. 0xCAFEBABEx0/athena. Public repositories only.',
+          'GitHub repository as owner/name, e.g. bluewa1ker/athena. Public repositories only.',
       },
       validate: (value: unknown) =>
         isRepoName(

@@ -6,7 +6,7 @@ variable "team_id" {
 variable "github_repo" {
   description = "GitHub repository both projects deploy from (owner/name)."
   type        = string
-  default     = "0xCAFEBABEx0/athena"
+  default     = "bluewa1ker/athena"
 }
 
 variable "production_branch" {

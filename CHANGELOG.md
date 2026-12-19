@@ -4,6 +4,16 @@ All notable changes to the site are listed here. The version rules are in
 [`docs/VERSIONING.md`](docs/VERSIONING.md); the release workflow publishes the
 section of each new version as a GitHub Release.
 
+## [1.9.1] - 2026-12-19
+
+### Changed
+
+- The repository moved from `0xCAFEBABEx0/athena` to `bluewa1ker/athena`.
+  The accessibility statement, the "Accessibility barrier" issue form, the
+  security notes and the example under a project's `repo` field in the CMS now
+  link to the new name, and Terraform's `github_repo` default is
+  `bluewa1ker/athena`.
+
 ## [1.9.0] - 2026-12-18
 
 ### Security
