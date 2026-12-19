@@ -91,7 +91,7 @@ The following moderate/low severity vulnerabilities were identified in transitiv
 
 ## References
 
-- GitHub Issue: [#8 - Security Vulnerabilities: Next.js and React CVE Investigation](https://github.com/0xCAFEBABEx0/athena/issues/8)
+- GitHub Issue: [#8 - Security Vulnerabilities: Next.js and React CVE Investigation](https://github.com/bluewa1ker/athena/issues/8)
 - [React Security Advisories](https://react.dev/community/versioning-policy#security-patches)
 - [Next.js Security Advisories](https://github.com/vercel/next.js/security/advisories)
 - [National Vulnerability Database](https://nvd.nist.gov/)

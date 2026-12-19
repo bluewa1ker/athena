@@ -760,7 +760,7 @@ export interface Form {
 export interface Project {
   id: number;
   /**
-   * GitHub repository as owner/name, e.g. 0xCAFEBABEx0/athena. Public repositories only.
+   * GitHub repository as owner/name, e.g. bluewa1ker/athena. Public repositories only.
    */
   repo: string;
   /**

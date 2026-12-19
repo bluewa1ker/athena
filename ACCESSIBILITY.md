@@ -80,7 +80,7 @@ The parts below say what has been checked and what has not.
 ## Reporting a barrier
 
 If something on the site is hard or impossible to use, please
-[open an accessibility issue](https://github.com/0xCAFEBABEx0/athena/issues/new?template=accessibility.yml).
+[open an accessibility issue](https://github.com/bluewa1ker/athena/issues/new?template=accessibility.yml).
 You can write in English, Japanese or Chinese.
 
 Helpful, if you have it: the page address, what you were trying to do, what

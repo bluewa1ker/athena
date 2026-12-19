@@ -30,7 +30,7 @@ Notes:
 - The CMS builds with Turbopack (Next 16 default). Client-side aliases live in
   `turbopack.resolveAlias`; the `webpack()` callback only applies to a
   `next build --webpack` fallback. See
-  [Build Configuration in AGENTS.md](../AGENTS.md#build-configuration-appscmsconfignextconfigmjs).
+  [Build Configuration in ARCHITECTURE.md](ARCHITECTURE.md#build-configuration-appscmsconfignextconfigmjs).
 - Each project deploys on the same branches; a push to `preview`/`main` builds
   **both** apps for that environment.
 
@@ -81,7 +81,7 @@ both Vercel projects:
 
 > Drift in `PREVIEW_SECRET` / `REVALIDATE_SECRET` shows up as **silent 401s** —
 > `invalidateWeb` logs the error but never throws. Full contract:
-> [AGENTS.md → CMS ⇄ Web Contract](../AGENTS.md#cms--web-contract).
+> [ARCHITECTURE.md → CMS ⇄ Web Contract](ARCHITECTURE.md#cms--web-contract).
 
 ## Environment Variables
 
