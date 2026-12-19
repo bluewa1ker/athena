@@ -145,7 +145,7 @@ repo, split by **Root Directory**:
 - **Package manager**: Bun `1.4.4`
 - The CMS builds with Turbopack. A client-side alias must live in
   `turbopack.resolveAlias` (the `webpack()` callback is ignored). See
-  [AGENTS.md → Build Configuration](../AGENTS.md#build-configuration-appscmsconfignextconfigmjs).
+  [ARCHITECTURE.md → Build Configuration](ARCHITECTURE.md#build-configuration-appscmsconfignextconfigmjs).
 
 Full project setup: [DEPLOYMENT.md](./DEPLOYMENT.md).
 

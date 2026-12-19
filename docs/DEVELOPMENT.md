@@ -86,10 +86,10 @@ apps/cms/.env            # copy from apps/cms/.env.example
 apps/web/.env            # copy from apps/web/.env.example
 ```
 
-See [Environment Variables in AGENTS.md](../AGENTS.md#environment-variables) for
+See [Environment Variables in API.md](API.md#5-environment-variables) for
 the full list. The CMS↔web contract (`WEB_URL`/`CMS_URL`, `PREVIEW_SECRET`,
 `REVALIDATE_SECRET`, `PAYLOAD_API_KEY`) is documented in
-[the CMS ⇄ Web Contract section](../AGENTS.md#cms--web-contract).
+[the CMS ⇄ Web Contract section](ARCHITECTURE.md#cms--web-contract).
 
 ## 🛠️ Tech Stack
 

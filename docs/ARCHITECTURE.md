@@ -324,7 +324,7 @@ Actions runs lint + type generation; it does not deploy. Details:
 
 Load-bearing CMS build settings (`withPayload`, the browser alias for
 `payload/internal`, Turbopack) are documented in
-[AGENTS.md → Build Configuration](../AGENTS.md#build-configuration-appscmsconfignextconfigmjs).
+[§8 Build Configuration](#build-configuration-appscmsconfignextconfigmjs).
 
 ## 6. The Retired CMS Frontend
 
