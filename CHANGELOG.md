@@ -4,6 +4,21 @@ All notable changes to the site are listed here. The version rules are in
 [`docs/VERSIONING.md`](docs/VERSIONING.md); the release workflow publishes the
 section of each new version as a GitHub Release.
 
+## [1.9.2] - 2026-12-27
+
+### Security
+
+- Payload 3.97 and Next.js 16.5.3, for the security fixes in Payload 3.97 and
+  Next.js 16.5.2. No schema change (checked against Payload 3.96 on an empty
+  database).
+
+### Changed
+
+- Dependency updates: `@vercel/functions` 4 in the web app (the major version
+  only raises its minimum Node.js to 22; one copy is now shared with
+  `@astrojs/vercel`) and Playwright 1.66.1. Sentry stays on 11.11: 11.28 still
+  has the `bun` export that breaks the CMS on Vercel's Bun runtime.
+
 ## [1.9.1] - 2026-12-19
 
 ### Changed

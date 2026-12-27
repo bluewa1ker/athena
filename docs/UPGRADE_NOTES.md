@@ -2,6 +2,18 @@
 
 A running log of notable dependency upgrades. Newest first.
 
+## Payload 3.97, Next.js 16.5.3, `@vercel/functions` 4 (1.9.2) — 2026-12-27
+
+| Package | From | To | Notes |
+|---|---|---|---|
+| `payload`, `@payloadcms/*` (cms, web) | 3.96.0 | 3.97.0 | Security release. `pg_dump --schema-only` after a push of both versions into empty databases is identical, so no SQL. Generated types and import map unchanged. Its breaking change (mongoose 9) is in `db-mongodb`, which we do not use. |
+| `next` (cms) | 16.5.1 | 16.5.3 | 16.5.2 holds the security fixes. |
+| `@vercel/functions` (web) | 3.10.3 | 4.0.4 | Minimum Node.js 22. From 3.13 the Runtime Cache hashes its keys with SHA-256, so entries written by older versions miss once. |
+| `@playwright/test` (web) | 1.66.0 | 1.66.1 | |
+
+Not taken: `@sentry/nextjs` 11.28 (#115). It still has the `bun` export that
+answers 500 on every CMS route on Vercel (see AGENTS.md).
+
 ## User roles (1.9.0) — 2026-12-18
 
 **CMS**
