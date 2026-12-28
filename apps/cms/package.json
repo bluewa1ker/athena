@@ -45,7 +45,7 @@
     "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/escape-html": "^1.0.4",
     "@types/node": "^24.19.5",
